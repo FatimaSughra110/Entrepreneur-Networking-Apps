@@ -1,0 +1,34 @@
+/* Container styling */
+.friends-page {
+    max-width: 800px;
+    margin: 100px auto 40px auto;
+    padding: 20px;
+    background: #fefefe;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  }
+  
+  /* Heading styling */
+  .friends-page h2 {
+    font-size: 26px;
+    font-weight: 700;
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+  }
+  
+  /* ProfileCard list */
+  .friend-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  /* Optional: if you want a loading state */
+  .loading-message {
+    text-align: center;
+    color: #777;
+    font-size: 16px;
+    margin-top: 20px;
+  }
+  

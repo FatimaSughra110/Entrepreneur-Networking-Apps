@@ -1,0 +1,58 @@
+/* Center the feed container */
+#feed {
+  margin: 20px auto;
+  max-width: 900px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.post {
+  background: #B0B7C3;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+}
+
+
+.post img {
+  width: 100% !important;
+  height: auto round !important;
+  object-fit: contain !important;
+  display: block !important;
+  margin: 10px auto 0 !important;
+  border-radius: 8px !important;
+}
+
+
+
+/* Heading styling */
+h2 {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+/* Responsive tweaks */
+@media (min-width: 640px) {
+  #feed {
+    max-width: 950px;
+  }
+}
+
+@media (min-width: 1024px) {
+  #feed {
+    max-width: 1100px;
+  }
+}
+@media (min-width: 640px) {
+  .post {
+    max-width: 750px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .post {
+    max-width: 800px;
+  }
+}
